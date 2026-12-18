@@ -1,31 +1,26 @@
 # CardputerOS
 
-A small app OS for the **M5Stack Cardputer** (StampS3 / ESP32-S3, 8&nbsp;MB flash, no PSRAM).
+A small app OS for the **M5Stack Cardputer**: notes, voice, Claude and a coding
+agent, on a computer that fits in a pocket.
 
-Thirteen apps, seven interchangeable AI backends, a theme system you can
-actually edit, BLE, infrared, and an Obsidian bridge — on a device that fits in
-a pocket.
+![The CardputerOS home screen on a Cardputer: a grid of apps with Ask selected, the clock, WiFi and battery above, and the hint strip below](docs/images/hero.png)
 
-```
-┌──────────────────────────────────────────┐
-│ ⌂ CardputerOS 0.2.0     14:32 ▁▃▅▇ ⌁ 82% │
-├──────────────────────────────────────────┤
-│ ┌────┐┌────┐┌────┐┌────┐                 │
-│ │1 ▤ ││2 ⏺ ││3 ▭ ││4 ‹›│                ▐│
-│ │Note││Voic││Ask ││Code│                 │
-│ └────┘└────┘└────┘└────┘                 │
-│ ┌────┐┌────┐┌────┐┌────┐                 │
-│ │5 ▭ ││6 ✓ ││7 ▣ ││8 ◷ │                 │
-│ │Tran││Task││Calc││Time│                 │
-│ └────┘└────┘└────┘└────┘                 │
-│ ┌────┐┌────┐┌────┐┌────┐                 │
-│ │9 ☁ ││10→ ││11☁ ││12▢ │                 │
-│ │Weat││Remo││Shar││File│                 │
-│ └────┘└────┘└────┘└────┘                 │
-├──────────────────────────────────────────┤
-│ home-wifi  mac  sd  Gemini via Mac       │
-└──────────────────────────────────────────┘
-```
+[Install](#install) · [Apps](#apps) · [Any assistant](#any-assistant-not-just-one) ·
+[Make it yours](#make-it-yours) · [Build](#build) · [Sponsor](#sponsor)
+
+CardputerOS is for anyone with a Cardputer (StampS3 / ESP32-S3, 8&nbsp;MB flash,
+no PSRAM) who wants it to be a daily tool rather than a demo. It has thirteen
+apps, seven interchangeable AI backends, a theme system you can actually edit,
+BLE, infrared, and an Obsidian bridge.
+
+- **Your notes stay files.** Notes and tasks are plain Markdown on the SD card,
+  so the card drops straight into an Obsidian vault.
+- **No API key needed.** With the Mac daemon, the `claude`, `codex` or `gemini`
+  CLI answers on the account you already have, at no per-token cost. Claude,
+  ChatGPT, Gemini, Groq, OpenRouter and a local Ollama work too.
+- **Talk instead of type.** Record a voice note, ask out loud, or translate into
+  any of 15 languages, each with one key.
+- **Free and MIT licensed.** Install it from a clone in four commands.
 
 ## Apps
 
